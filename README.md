@@ -139,21 +139,36 @@ The project explores statistical anomaly detection and machine learning techniqu
 ## 📁 Repository Structure
 
 ```text
---math461-ml-lab/
-├── index.html
-└── README.md
+math461-ml-lab/
+│
+├── index.html       # Main website entry point
+├── README.md        # GitHub project documentation
+│
+├── assets/          # Images, icons, logos, and other static resources
+│
+├── css/             # Stylesheets (when maintained separately)
+│
+└── js/              # JavaScript files (when maintained separately)
 ```
 
-The structure above describes the core website repository. Add separate assets, stylesheets, scripts, notebooks, or documentation folders only when those files are included in the project.
+**Folder descriptions:**
+- **index.html:** Contains the main website structure and loads the required stylesheets and scripts.
+- **README.md:** Explains the project, features, technologies, setup, and academic information.
+- **assets/:** Stores images, icons, logos, and other media used by the website.
+- **css/:** Stores external CSS files if the website styles are separated from the HTML.
+- **js/:** Stores JavaScript files if the website functionality is separated from the HTML.
+
+*Note: This is the intended/organized project structure. The folders should be present in the repository when you add their corresponding files. Git does not track empty folders.*
 
 ---
 
 ## ⚙️ Run Locally
 
-1. Clone or download this repository.
+1. Clone or download the repository.
 2. Open the project folder in a code editor.
 3. Open `index.html` in a modern web browser.
-4. For local development, use a development server such as the VS Code Live Server extension if needed.
+4. If the project uses separate CSS, JavaScript, or asset files, keep the folder structure intact.
+5. For local development, use a development server such as the VS Code Live Server extension if needed.
 
 No Python environment is required just to open a static HTML website. Python and its libraries are relevant to the separate machine learning examples and experiments.
 
