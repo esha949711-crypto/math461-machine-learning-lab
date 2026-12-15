@@ -1,4 +1,4 @@
-# Royal Quantum
+# 👑 Royal Quantum
 ## MATH 461 — Interactive Machine Learning Laboratory
 
 **Learn • Visualize • Experiment • Innovate**
@@ -9,7 +9,7 @@ The platform is designed to help students move from mathematical theory to an in
 
 ---
 
-## Visual Identity — Royal Quantum
+## 🎨 Visual Identity — Royal Quantum
 
 The interface uses an elegant **Midnight Navy × Champagne Gold** palette for a premium academic research-lab aesthetic.
 
@@ -36,7 +36,7 @@ The design keeps navy as the dominant color and uses gold selectively for emphas
 
 ---
 
-## Project Objectives
+## 🎯 Project Objectives
 
 - Explain core machine learning concepts and mathematical foundations.
 - Make algorithms easier to understand through interactive visual demonstrations.
@@ -48,20 +48,20 @@ The design keeps navy as the dominant color and uses gold selectively for emphas
 
 ---
 
-## Platform Features
+## ✨ Platform Features
 
 The website organizes its learning experience into **18 navigation destinations**.
 
-### 1. Machine Learning Foundations
+### 🧠 1. Machine Learning Foundations
 Introductions to machine learning, supervised and unsupervised learning, inductive bias, data representation, and the Scikit-learn estimator workflow.
 
-### 2. Mathematical Foundations
+### 📐 2. Mathematical Foundations
 Learning resources and interactive demonstrations for linear algebra, vectors and matrices, eigenvalues, vector calculus, gradient descent, probability, and Bayes' theorem.
 
-### 3. Data Laboratory
+### 🧪 3. Data Laboratory
 Topics include data acquisition, data wrangling, missing values, outlier handling, feature engineering, scaling, training and validation, cross-validation, and data leakage prevention.
 
-### 4. Supervised Learning
+### 📊 4. Supervised Learning
 Core algorithms include:
 - Linear Regression
 - Logistic Regression
@@ -71,13 +71,13 @@ Core algorithms include:
 - Decision Trees
 - Random Forest
 
-### 5. Unsupervised Learning and Computer Vision
+### 🔍 5. Unsupervised Learning and Computer Vision
 Explores k-Means clustering, Principal Component Analysis (PCA), manifold learning, dimensionality reduction, and face-detection concepts.
 
-### 6. Interactive Visualization Gallery
+### 📈 6. Interactive Visualization Gallery
 Visual explanations of decision boundaries, classification regions, regression surfaces, clustering, and dimensionality reduction, including interactive 2D and 3D views.
 
-### 7. Algorithm Animation Laboratory
+### 🎞️ 7. Algorithm Animation Laboratory
 Step-by-step demonstrations of:
 1. kNN distance and voting
 2. Naive Bayes posterior probability
@@ -88,19 +88,19 @@ Step-by-step demonstrations of:
 7. Random Forest voting
 8. k-Means centroid optimization
 
-### 8. Dynamic Simulation Laboratory
+### ⚙️ 8. Dynamic Simulation Laboratory
 Interactive demonstrations covering regression, classification, clustering, dimensionality reduction, manifold learning, and face detection.
 
-### 9. What-If Playground
+### 🧩 9. What-If Playground
 Experiment with model settings, compare baseline and modified configurations, and examine how parameter changes affect model behavior.
 
-### 10. Algorithm Comparison Workbench
+### ⚖️ 10. Algorithm Comparison Workbench
 Explore classification, regression, clustering, and dimensionality-reduction methods using relevant evaluation measures.
 
-### 11. Real-World Applications
+### 🌍 11. Real-World Applications
 Examples and learning activities related to academic performance, industrial and supply-chain analytics, healthcare classification, natural language processing, spam detection, computer vision, and genomics.
 
-### 12. Digital Artifact Gallery
+### 🖥️ 12. Digital Artifact Gallery
 Interactive learning tools and applied demonstrations, including:
 - Student Performance Studio
 - Customer Segmentation Studio
@@ -108,29 +108,29 @@ Interactive learning tools and applied demonstrations, including:
 - Naive Bayes Spam / News Classifier
 - Model Evaluation Workbench
 
-### 13. Python and Scikit-learn Laboratory
+### 🐍 13. Python and Scikit-learn Laboratory
 Practical code examples with explanations of implementation steps, libraries, algorithms, and outputs.
 
-### 14. Dataset Repository
+### 🗂️ 14. Dataset Repository
 Dataset references and examples for practicing data exploration, preprocessing, and machine learning workflows.
 
-### 15. Assessment Centre
+### 📝 15. Assessment Centre
 Conceptual and numerical practice questions, topic-based revision, interactive assessment, and viva preparation.
 
-### 16. Semester Project
+### 🚀 16. Semester Project
 An end-to-end project learning pathway covering problem definition, data preparation, model development, evaluation, and interpretation.
 
-### 17. About and References
+### 📚 17. About and References
 Project background, academic context, and further learning resources.
 
-### 18. Unsupervised Learning Navigation
+### 🧭 18. Unsupervised Learning Navigation
 A dedicated navigation destination that opens the relevant learning area and selects unsupervised-learning content.
 
 ---
 
-## Applied Machine Learning Project
+## 🏭 Applied Machine Learning Project
 
-### Inventory Anomaly Detection System
+### 📦 Inventory Anomaly Detection System
 
 The project connects course concepts with an applied inventory anomaly-detection workflow. Its objective is to identify unusual inventory patterns that may require further review.
 
@@ -150,7 +150,7 @@ Anomaly flags are indicators for investigation, not automatically confirmed erro
 
 ---
 
-## Technology Stack
+## 🛠️ Technology Stack
 
 | Technology | Role |
 |---|---|
@@ -170,7 +170,7 @@ Anomaly flags are indicators for investigation, not automatically confirmed erro
 
 ---
 
-## Repository Structure
+## 📁 Repository Structure
 
 ```text
 math461-machine-learning-lab/
@@ -182,7 +182,7 @@ The repository currently uses a compact single-file website structure. Separate 
 
 ---
 
-## Run Locally
+## 💻 Run Locally
 
 1. Clone or download this repository.
 2. Open the project folder in your code editor.
@@ -195,7 +195,7 @@ No Python environment is required to open the static website. Python is relevant
 
 ---
 
-## Academic Information
+## 🎓 Academic Information
 
 | Field | Details |
 |---|---|
@@ -211,7 +211,7 @@ No Python environment is required to open the static website. Python is relevant
 
 ---
 
-## References and Further Reading
+## 📖 References and Further Reading
 
 - Hastie, Tibshirani, and Friedman — *The Elements of Statistical Learning*.
 - Christopher M. Bishop — *Pattern Recognition and Machine Learning*.
@@ -222,7 +222,7 @@ No Python environment is required to open the static website. Python is relevant
 
 ---
 
-## Project Vision
+## 💡 Project Vision
 
 Royal Quantum aims to make machine learning education more visual, experimental, and accessible. Students can study the mathematical ideas behind algorithms, observe how models behave, experiment with parameters, compare methods, and connect classroom learning with practical problems.
 
@@ -230,7 +230,7 @@ Royal Quantum aims to make machine learning education more visual, experimental,
 
 ---
 
-## Developed By
+## 👩‍💻 Developed By
 
 **Esha Khurram**  
 BS Mathematics — Semester VII  
