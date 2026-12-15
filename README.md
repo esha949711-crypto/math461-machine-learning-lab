@@ -1,18 +1,45 @@
-# 💎 Emerald Intelligence
-## MATH 461 – Interactive Machine Learning Laboratory
+# Royal Quantum
+## MATH 461 — Interactive Machine Learning Laboratory
 
 **Learn • Visualize • Experiment • Innovate**
 
-Emerald Intelligence is an interactive educational platform created for **MATH 461 – Fundamentals of Machine Learning**. It brings together mathematical foundations, machine learning concepts, algorithm visualizations, simulations, Python examples, practical applications, and assessment activities in one learning environment.
+Royal Quantum is an interactive learning environment for **MATH 461 – Fundamentals of Machine Learning**. It brings mathematical foundations, machine learning concepts, algorithm demonstrations, visualizations, simulations, Python learning resources, practical applications, and assessment activities together in one browser-based laboratory.
 
-The project is designed to help students connect mathematical theory with the behavior and practical use of machine learning algorithms.
+The platform is designed to help students move from mathematical theory to an intuitive understanding of how machine learning methods work.
 
 ---
 
-## 🎯 Project Objectives
+## Visual Identity — Royal Quantum
+
+The interface uses an elegant **Midnight Navy × Champagne Gold** palette for a premium academic research-lab aesthetic.
+
+| Design role | Color | Hex |
+|---|---|---|
+| Main background | Midnight Navy | `#050B18` |
+| Navigation / secondary background | Royal Navy | `#0B1730` |
+| Sidebar | Deep Navy | `#081326` |
+| Cards | Navy Slate | `#0E1C35` |
+| Elevated surfaces | Deep Blue | `#142747` |
+| Primary accent | Champagne Gold | `#C6A96B` |
+| Highlight accent | Soft Gold | `#E5CC91` |
+| Supporting accent | Sky Blue | `#67B7E8` |
+| Main text | Warm Ivory | `#F3F0E8` |
+| Secondary text | Muted Blue-Gray | `#A9B7CA` |
+| Borders | Slate Blue | `#263954` |
+
+**Typography**
+- **Cormorant Garamond** — editorial-style headings.
+- **Plus Jakarta Sans** — interface and body text.
+- **JetBrains Mono** — code and technical values.
+
+The design keeps navy as the dominant color and uses gold selectively for emphasis, active states, and important controls.
+
+---
+
+## Project Objectives
 
 - Explain core machine learning concepts and mathematical foundations.
-- Make algorithms easier to understand through visual and interactive demonstrations.
+- Make algorithms easier to understand through interactive visual demonstrations.
 - Explore supervised and unsupervised learning methods.
 - Experiment with model parameters and observe their effects.
 - Compare machine learning approaches and evaluation measures.
@@ -21,7 +48,9 @@ The project is designed to help students connect mathematical theory with the be
 
 ---
 
-## ✨ Platform Features
+## Platform Features
+
+The website organizes its learning experience into **18 navigation destinations**.
 
 ### 1. Machine Learning Foundations
 Introductions to machine learning, supervised and unsupervised learning, inductive bias, data representation, and the Scikit-learn estimator workflow.
@@ -29,7 +58,7 @@ Introductions to machine learning, supervised and unsupervised learning, inducti
 ### 2. Mathematical Foundations
 Learning resources and interactive demonstrations for linear algebra, vectors and matrices, eigenvalues, vector calculus, gradient descent, probability, and Bayes' theorem.
 
-### 3. Data Preparation Laboratory
+### 3. Data Laboratory
 Topics include data acquisition, data wrangling, missing values, outlier handling, feature engineering, scaling, training and validation, cross-validation, and data leakage prevention.
 
 ### 4. Supervised Learning
@@ -46,7 +75,7 @@ Core algorithms include:
 Explores k-Means clustering, Principal Component Analysis (PCA), manifold learning, dimensionality reduction, and face-detection concepts.
 
 ### 6. Interactive Visualization Gallery
-Visual explanations of concepts such as decision boundaries, classification regions, regression surfaces, clustering, and dimensionality reduction. The platform includes interactive 2D and 3D visualizations.
+Visual explanations of decision boundaries, classification regions, regression surfaces, clustering, and dimensionality reduction, including interactive 2D and 3D views.
 
 ### 7. Algorithm Animation Laboratory
 Step-by-step demonstrations of:
@@ -62,23 +91,17 @@ Step-by-step demonstrations of:
 ### 8. Dynamic Simulation Laboratory
 Interactive demonstrations covering regression, classification, clustering, dimensionality reduction, manifold learning, and face detection.
 
-### 9. What-If Experimentation
+### 9. What-If Playground
 Experiment with model settings, compare baseline and modified configurations, and examine how parameter changes affect model behavior.
 
-### 10. Algorithm Comparison
-A workbench for exploring classification, regression, clustering, and dimensionality-reduction methods using relevant evaluation measures.
+### 10. Algorithm Comparison Workbench
+Explore classification, regression, clustering, and dimensionality-reduction methods using relevant evaluation measures.
 
 ### 11. Real-World Applications
-Examples and learning activities related to:
-- Academic performance and student-risk prediction
-- Industrial and supply-chain analytics
-- Healthcare classification
-- Natural Language Processing and spam detection
-- Computer vision
-- Genomics and dimensionality reduction
+Examples and learning activities related to academic performance, industrial and supply-chain analytics, healthcare classification, natural language processing, spam detection, computer vision, and genomics.
 
-### 12. Interactive Digital Artifacts
-The platform includes learning tools such as:
+### 12. Digital Artifact Gallery
+Interactive learning tools and applied demonstrations, including:
 - Student Performance Studio
 - Customer Segmentation Studio
 - House Price Estimator
@@ -88,19 +111,28 @@ The platform includes learning tools such as:
 ### 13. Python and Scikit-learn Laboratory
 Practical code examples with explanations of implementation steps, libraries, algorithms, and outputs.
 
-### 14. Dataset Learning Resources
-A collection of dataset references and examples for practicing data exploration, preprocessing, and machine learning workflows.
+### 14. Dataset Repository
+Dataset references and examples for practicing data exploration, preprocessing, and machine learning workflows.
 
-### 15. Assessment and Viva Preparation
+### 15. Assessment Centre
 Conceptual and numerical practice questions, topic-based revision, interactive assessment, and viva preparation.
+
+### 16. Semester Project
+An end-to-end project learning pathway covering problem definition, data preparation, model development, evaluation, and interpretation.
+
+### 17. About and References
+Project background, academic context, and further learning resources.
+
+### 18. Unsupervised Learning Navigation
+A dedicated navigation destination that opens the relevant learning area and selects unsupervised-learning content.
 
 ---
 
-## 🚀 Applied Machine Learning Project
+## Applied Machine Learning Project
 
 ### Inventory Anomaly Detection System
 
-The project also connects course concepts with an applied inventory anomaly-detection workflow. The objective is to identify unusual inventory patterns that may require further review.
+The project connects course concepts with an applied inventory anomaly-detection workflow. Its objective is to identify unusual inventory patterns that may require further review.
 
 The workflow covers:
 1. Problem definition
@@ -114,67 +146,56 @@ The workflow covers:
 9. Result interpretation
 10. Decision support
 
-The project explores statistical anomaly detection and machine learning techniques. Anomaly flags should be treated as items for investigation, not automatically as confirmed errors or fraud.
+Anomaly flags are indicators for investigation, not automatically confirmed errors or fraud.
 
 ---
 
-## 🧰 Technology Stack
+## Technology Stack
 
-| Technology | Purpose |
+| Technology | Role |
 |---|---|
-| HTML5 | Page structure |
-| CSS3 | Layout, styling, and responsive design |
-| JavaScript | Interactive behavior and visual demonstrations |
-| Python | Machine learning examples and experiments |
-| Scikit-learn | Machine learning algorithms and evaluation |
-| NumPy | Numerical computation |
-| Pandas | Data manipulation |
-| Matplotlib | Scientific plotting and visualization |
-| Jupyter Notebook | Experimentation and reproducible workflows |
-| Git and GitHub | Version control and source management |
+| HTML5 | Website structure |
+| CSS3 | Styling, layout, and responsive presentation |
+| JavaScript | Navigation, interactions, and visual demonstrations |
+| Tailwind CSS CDN | Utility-based styling |
+| KaTeX | Mathematical notation rendering |
+| Plotly.js | Interactive charts and 2D/3D visualizations |
+| Google Fonts | Interface typography |
+| Python | Supporting machine learning examples and experiments |
+| Scikit-learn, NumPy, Pandas | Python learning and ML workflows |
+| GitHub | Source control and project hosting |
 | Vercel | Website deployment |
 
+> **Architecture note:** The current website is a static, single-page application. Its main HTML, CSS, and JavaScript are contained in `index.html`. Python and machine learning libraries are referenced as learning technologies; they are not a server-side backend for this website.
+
 ---
 
-## 📁 Repository Structure
+## Repository Structure
 
 ```text
-math461-ml-lab/
-│
-├── index.html       # Main website entry point
-├── README.md        # GitHub project documentation
-│
-├── assets/          # Images, icons, logos, and other static resources
-│
-├── css/             # Stylesheets (when maintained separately)
-│
-└── js/              # JavaScript files (when maintained separately)
+math461-machine-learning-lab/
+├── index.html   # Main website (HTML, embedded CSS and JavaScript)
+└── README.md    # Project documentation
 ```
 
-**Folder descriptions:**
-- **index.html:** Contains the main website structure and loads the required stylesheets and scripts.
-- **README.md:** Explains the project, features, technologies, setup, and academic information.
-- **assets/:** Stores images, icons, logos, and other media used by the website.
-- **css/:** Stores external CSS files if the website styles are separated from the HTML.
-- **js/:** Stores JavaScript files if the website functionality is separated from the HTML.
-
-*Note: This is the intended/organized project structure. The folders should be present in the repository when you add their corresponding files. Git does not track empty folders.*
+The repository currently uses a compact single-file website structure. Separate `css/`, `js/`, and `assets/` directories are not required by the current implementation.
 
 ---
 
-## ⚙️ Run Locally
+## Run Locally
 
-1. Clone or download the repository.
-2. Open the project folder in a code editor.
+1. Clone or download this repository.
+2. Open the project folder in your code editor.
 3. Open `index.html` in a modern web browser.
-4. If the project uses separate CSS, JavaScript, or asset files, keep the folder structure intact.
-5. For local development, use a development server such as the VS Code Live Server extension if needed.
+4. For a local development workflow, you can use a development server such as the VS Code Live Server extension.
 
-No Python environment is required just to open a static HTML website. Python and its libraries are relevant to the separate machine learning examples and experiments.
+The website loads several libraries and fonts from external CDNs. An internet connection is therefore needed for all externally hosted styling, fonts, charts, and math-rendering features to load.
+
+No Python environment is required to open the static website. Python is relevant to the separate code examples and machine learning experiments presented as learning resources.
 
 ---
 
-## 🎓 Academic Information
+## Academic Information
 
 | Field | Details |
 |---|---|
@@ -190,29 +211,29 @@ No Python environment is required just to open a static HTML website. Python and
 
 ---
 
-## 📚 References and Further Reading
+## References and Further Reading
 
 - Hastie, Tibshirani, and Friedman — *The Elements of Statistical Learning*.
 - Christopher M. Bishop — *Pattern Recognition and Machine Learning*.
 - Aurélien Géron — *Hands-On Machine Learning with Scikit-Learn, Keras & TensorFlow*.
 - Tom M. Mitchell — *Machine Learning*.
-- Scikit-learn documentation and educational materials.
+- [Scikit-learn documentation](https://scikit-learn.org/stable/).
 - Viola and Jones — *Rapid Object Detection using a Boosted Cascade of Simple Features* (2001).
 
 ---
 
-## 💡 Project Vision
+## Project Vision
 
-Emerald Intelligence aims to make machine learning education more visual, experimental, and accessible. Students can study the mathematical ideas behind algorithms, observe how models behave, experiment with parameters, compare methods, and connect classroom learning with practical problems.
+Royal Quantum aims to make machine learning education more visual, experimental, and accessible. Students can study the mathematical ideas behind algorithms, observe how models behave, experiment with parameters, compare methods, and connect classroom learning with practical problems.
 
 **From Mathematical Foundations to Intelligent Applications.**
 
 ---
 
-## 👩‍💻 Developed By
+## Developed By
 
 **Esha Khurram**  
-BS Mathematics – Semester VII  
+BS Mathematics — Semester VII  
 CASPAM, Bahauddin Zakariya University  
 Multan, Pakistan
 
@@ -222,6 +243,7 @@ Multan, Pakistan
 ---
 
 <p align="center">
-  <strong>💎 Emerald Intelligence</strong><br>
+  <strong>ROYAL QUANTUM</strong><br>
+  <em>Midnight Navy • Champagne Gold</em><br>
   Learn • Visualize • Experiment • Innovate
 </p>
