@@ -1690,7 +1690,7 @@
 
           const bx = W * 0.48 + r2() * (W * 0.42);
           const by = H * 0.42 + r2() * (H * 0.42);
-          mctx.fillStyle = '#D8B68A';
+          mctx.fillStyle = '#8D405C';
           mctx.beginPath();
           mctx.moveTo(bx, by - 3.5); mctx.lineTo(bx - 3.5, by + 3); mctx.lineTo(bx + 3.5, by + 3);
           mctx.closePath(); mctx.fill();
@@ -2351,7 +2351,7 @@
           const q = [3.8, 3.9];
           traces = [
             { x: c0x, y: c0y, mode: 'markers', name: 'Class 0 (Negative)', marker: { color: '#D8B68A', size: 9 } },
-            { x: c1x, y: c1y, mode: 'markers', name: 'Class 1 (Positive)', marker: { color: '#D8B68A', size: 9 } },
+            { x: c1x, y: c1y, mode: 'markers', name: 'Class 1 (Positive)', marker: { color: '#8D405C', size: 9 } },
             { x: [q[0]], y: [q[1]], mode: 'markers', name: 'Query Point x*', marker: { color: '#FBBF24', size: 14, symbol: 'star' } }
           ];
           desc = 'Euclidean neighborhood N₅(x*) encloses the 5 closest training points around query x* = (3.8, 3.9), assigning the majority class label.';
@@ -2389,7 +2389,7 @@
           title = '2D-05: Support Vector Machine Maximum-Margin Street';
           traces = [
             { x: [1, 1.5, 2, 1.2], y: [4, 4.8, 4.5, 3.2], mode: 'markers', name: 'Class -1', marker: { color: '#D8B68A', size: 10 } },
-            { x: [4, 4.5, 5, 4.8], y: [1.5, 2.2, 1.8, 1.0], mode: 'markers', name: 'Class +1', marker: { color: '#D8B68A', size: 10 } },
+            { x: [4, 4.5, 5, 4.8], y: [1.5, 2.2, 1.8, 1.0], mode: 'markers', name: 'Class +1', marker: { color: '#8D405C', size: 10 } },
             { x: [0.5, 5.5], y: [1.0, 5.0], mode: 'lines', name: 'Hyperplane wᵀx+b=0', line: { color: '#F8F1EA', width: 2.5 } },
             { x: [0.5, 5.5], y: [1.8, 5.8], mode: 'lines', name: 'Margin +1', line: { color: '#D8B68A', dash: 'dash' } },
             { x: [0.5, 5.5], y: [0.2, 4.2], mode: 'lines', name: 'Margin -1', line: { color: '#D8B68A', dash: 'dash' } }
