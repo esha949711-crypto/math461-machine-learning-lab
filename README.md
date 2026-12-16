@@ -1,9 +1,9 @@
-# 👑 Burgundy Royale
-## MATH 461 — Interactive Machine Learning Laboratory
+# 🧠 ML Intelligence Lab
+## MATH 461 — Advanced Machine Learning & Research Laboratory
 
 **Learn • Visualize • Experiment • Innovate**
 
-Burgundy Royale is an interactive learning environment for **MATH 461 – Fundamentals of Machine Learning**. It brings mathematical foundations, machine learning concepts, algorithm demonstrations, visualizations, simulations, Python learning resources, practical applications, and assessment activities together in one browser-based laboratory.
+**ML Intelligence Lab** is an interactive learning environment for **MATH 461 – Fundamentals of Machine Learning**. It brings mathematical foundations, machine learning concepts, algorithm demonstrations, visualizations, simulations, Python learning resources, practical applications, and assessment activities together in one browser-based laboratory.
 
 The platform helps students move from mathematical theory to an intuitive understanding of how machine learning methods work.
 
@@ -228,7 +228,7 @@ No Python environment is required to open the static website. Python is relevant
 
 ## 💡 Project Vision
 
-Burgundy Royale aims to make machine learning education more visual, experimental, and accessible. Students can study the mathematical ideas behind algorithms, observe how models behave, experiment with parameters, compare methods, and connect classroom learning with practical problems.
+**ML Intelligence Lab** aims to make machine learning education more visual, experimental, and accessible. Students can study the mathematical ideas behind algorithms, observe how models behave, experiment with parameters, compare methods, and connect classroom learning with practical problems.
 
 **From Mathematical Foundations to Intelligent Applications.**
 
@@ -247,7 +247,7 @@ Multan, Pakistan
 ---
 
 <p align="center">
-  <strong>👑 BURGUNDY ROYALE</strong><br>
+  <strong>🧠 ML INTELLIGENCE LAB</strong><br>
   <em>Deep Burgundy • Royal Wine • Champagne Gold</em><br>
   Learn • Visualize • Experiment • Innovate
 </p>
