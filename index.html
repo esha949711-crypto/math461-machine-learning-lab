@@ -69,7 +69,7 @@
       --bg-elevated: #421A2D;
       --gold-main: #D8B68A;
       --gold-highlight: #F0D7B5;
-      --blue-accent: #B88A5A;
+      --gold-accent: #B88A5A;
       --text-main: #F8F1EA;
       --text-secondary: #C4AFAF;
       --border-color: rgba(216, 182, 138, 0.24);
@@ -2430,7 +2430,7 @@
           title = '2D-09: Isomap / LLE Unrolled Intrinsic Manifold Coordinates';
           const t = Array.from({ length: 60 }, (_, i) => 1.5 + (i / 60) * 4.5);
           const h = Array.from({ length: 60 }, () => (rng() - 0.5) * 4);
-          traces = [{ x: t, y: h, mode: 'markers', name: 'Unrolled Geodesic Sheet', marker: { color: t, colorscale: 'Viridis', size: 8 } }];
+          traces = [{ x: t, y: h, mode: 'markers', name: 'Unrolled Geodesic Sheet', marker: { color: t, colorscale: [[0, '#10070D'], [0.35, '#421A2D'], [0.7, '#8D405C'], [1, '#F0D7B5']], size: 8 } }];
           desc = 'Manifold learning preserves local geodesic neighborhoods along the curved Swiss Roll, unrolling a 3D spiral into a flat 2D intrinsic coordinate chart.';
           metrics = 'Method: Isomap (k = 10)\nTrustworthiness T(10) = 0.991';
         } else if (type === 'kmeans') {
@@ -2492,7 +2492,7 @@
           title = '3D-02: Logistic Regression 3D Sigmoid Probability Surface';
           const g = Array.from({ length: 18 }, (_, i) => -4 + i * 0.5);
           const zSurf = g.map(y => g.map(x => 1 / (1 + Math.exp(-(1.2 * x + 1.0 * y)))));
-          traces = [{ x: g, y: g, z: zSurf, type: 'surface', colorscale: 'Viridis', showscale: false }];
+          traces = [{ x: g, y: g, z: zSurf, type: 'surface', colorscale: [[0, '#10070D'], [0.35, '#421A2D'], [0.7, '#8D405C'], [1, '#F0D7B5']], showscale: false }];
           desc = 'Visualizes P(y=1 | x₁, x₂) = σ(w₁x₁ + w₂x₂ + b) rising smoothly from 0 to 1 across the linear decision contour wᵀx + b = 0.';
         } else if (type === 'svmrbf') {
           title = '3D-03: SVM Kernel Lifting φ(x₁, x₂) = (x₁, x₂, x₁² + x₂²)';
