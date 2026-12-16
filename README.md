@@ -1,38 +1,43 @@
-# 👑 Royal Quantum
+# 👑 Burgundy Royale
 ## MATH 461 — Interactive Machine Learning Laboratory
 
 **Learn • Visualize • Experiment • Innovate**
 
-Royal Quantum is an interactive learning environment for **MATH 461 – Fundamentals of Machine Learning**. It brings mathematical foundations, machine learning concepts, algorithm demonstrations, visualizations, simulations, Python learning resources, practical applications, and assessment activities together in one browser-based laboratory.
+Burgundy Royale is an interactive learning environment for **MATH 461 – Fundamentals of Machine Learning**. It brings mathematical foundations, machine learning concepts, algorithm demonstrations, visualizations, simulations, Python learning resources, practical applications, and assessment activities together in one browser-based laboratory.
 
-The platform is designed to help students move from mathematical theory to an intuitive understanding of how machine learning methods work.
+The platform helps students move from mathematical theory to an intuitive understanding of how machine learning methods work.
+
+<p align="center">
+  <a href="https://math461-ml-lab.vercel.app/"><strong>🌐 Open the Live Website</strong></a>
+  &nbsp;•&nbsp;
+  <a href="https://github.com/esha949711-crypto/math461-machine-learning-lab"><strong>💻 View Source Code</strong></a>
+</p>
 
 ---
 
-## 🎨 Visual Identity — Burgundy Royale
+## 🎨 Design System — Burgundy Royale
 
-The interface uses an elegant **Deep Burgundy × Wine Red × Champagne Gold × Warm Ivory** palette for a premium academic research-lab aesthetic.
+The website uses a refined **Deep Burgundy × Royal Wine × Champagne Gold × Warm Ivory** visual identity. The theme is applied throughout the interface, including navigation, page backgrounds, cards, buttons, borders, interactive controls, highlights, and typography.
 
 | Design role | Color | Hex |
 |---|---|---|
-| Main background | Deep Burgundy | `#2B101C` |
-| Navigation / secondary background | Burgundy Noir | `#351625` |
-| Sidebar | Dark Merlot | `#421B2D` |
-| Cards | Rich Wine | `#451C30` |
-| Elevated surfaces | Velvet Burgundy | `#57263D` |
+| Deep background | Deep Burgundy | `#10070D` |
+| Secondary background | Burgundy Noir | `#1B0B14` |
+| Card surface | Rich Wine | `#2B101C` |
+| Elevated surface | Plum Wine | `#421A2D` |
+| Burgundy accent | Royal Wine | `#6B233D` |
 | Primary accent | Champagne Gold | `#D8B68A` |
-| Highlight accent | Soft Champagne | `#F0D9B8` |
-| Supporting accent | Rosewood | `#8D405C` |
-| Main text | Warm Ivory | `#F5ECE9` |
-| Secondary text | Muted Mauve | `#CBBCC2` |
-| Borders | Dusty Burgundy | `#704055` |
+| Highlight accent | Soft Champagne | `#F0D7B5` |
+| Supporting text | Muted Mauve | `#C4AFAF` |
+| Main text | Warm Ivory | `#F8F1EA` |
 
 **Typography**
-- **Cormorant Garamond** — editorial-style headings.
-- **Plus Jakarta Sans** — interface and body text.
+- **Cormorant Garamond** — elegant display headings.
+- **Plus Jakarta Sans** — readable interface and body text.
 - **JetBrains Mono** — code and technical values.
 
-The design keeps deep burgundy dominant, uses champagne gold selectively for emphasis and important controls, and reserves warm ivory for clear, comfortable reading.
+The visual approach combines dark, layered surfaces with restrained champagne-gold accents, warm readable text, subtle glow effects, and responsive layouts.
+
 ---
 
 ## 🎯 Project Objectives
@@ -58,7 +63,7 @@ Introductions to machine learning, supervised and unsupervised learning, inducti
 Learning resources and interactive demonstrations for linear algebra, vectors and matrices, eigenvalues, vector calculus, gradient descent, probability, and Bayes' theorem.
 
 ### 🧪 3. Data Laboratory
-Topics include data acquisition, data wrangling, missing values, outlier handling, feature engineering, scaling, training and validation, cross-validation, and data leakage prevention.
+Data acquisition, data wrangling, missing values, outlier handling, feature engineering, scaling, training and validation, cross-validation, and data leakage prevention.
 
 ### 📊 4. Supervised Learning
 Core algorithms include:
@@ -223,7 +228,7 @@ No Python environment is required to open the static website. Python is relevant
 
 ## 💡 Project Vision
 
-Royal Quantum aims to make machine learning education more visual, experimental, and accessible. Students can study the mathematical ideas behind algorithms, observe how models behave, experiment with parameters, compare methods, and connect classroom learning with practical problems.
+Burgundy Royale aims to make machine learning education more visual, experimental, and accessible. Students can study the mathematical ideas behind algorithms, observe how models behave, experiment with parameters, compare methods, and connect classroom learning with practical problems.
 
 **From Mathematical Foundations to Intelligent Applications.**
 
@@ -242,7 +247,7 @@ Multan, Pakistan
 ---
 
 <p align="center">
-  <strong>ROYAL QUANTUM</strong><br>
-  <em>Burgundy Royale • Champagne Gold</em><br>
+  <strong>👑 BURGUNDY ROYALE</strong><br>
+  <em>Deep Burgundy • Royal Wine • Champagne Gold</em><br>
   Learn • Visualize • Experiment • Innovate
 </p>
