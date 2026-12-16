@@ -9,31 +9,30 @@ The platform is designed to help students move from mathematical theory to an in
 
 ---
 
-## 🎨 Visual Identity — Royal Quantum
+## 🎨 Visual Identity — Burgundy Royale
 
-The interface uses an elegant **Midnight Navy × Champagne Gold** palette for a premium academic research-lab aesthetic.
+The interface uses an elegant **Deep Burgundy × Wine Red × Champagne Gold × Warm Ivory** palette for a premium academic research-lab aesthetic.
 
 | Design role | Color | Hex |
 |---|---|---|
-| Main background | Midnight Navy | `#050B18` |
-| Navigation / secondary background | Royal Navy | `#0B1730` |
-| Sidebar | Deep Navy | `#081326` |
-| Cards | Navy Slate | `#0E1C35` |
-| Elevated surfaces | Deep Blue | `#142747` |
-| Primary accent | Champagne Gold | `#C6A96B` |
-| Highlight accent | Soft Gold | `#E5CC91` |
-| Supporting accent | Sky Blue | `#67B7E8` |
-| Main text | Warm Ivory | `#F3F0E8` |
-| Secondary text | Muted Blue-Gray | `#A9B7CA` |
-| Borders | Slate Blue | `#263954` |
+| Main background | Deep Burgundy | `#2B101C` |
+| Navigation / secondary background | Burgundy Noir | `#351625` |
+| Sidebar | Dark Merlot | `#421B2D` |
+| Cards | Rich Wine | `#451C30` |
+| Elevated surfaces | Velvet Burgundy | `#57263D` |
+| Primary accent | Champagne Gold | `#D8B68A` |
+| Highlight accent | Soft Champagne | `#F0D9B8` |
+| Supporting accent | Rosewood | `#8D405C` |
+| Main text | Warm Ivory | `#F5ECE9` |
+| Secondary text | Muted Mauve | `#CBBCC2` |
+| Borders | Dusty Burgundy | `#704055` |
 
 **Typography**
 - **Cormorant Garamond** — editorial-style headings.
 - **Plus Jakarta Sans** — interface and body text.
 - **JetBrains Mono** — code and technical values.
 
-The design keeps navy as the dominant color and uses gold selectively for emphasis, active states, and important controls.
-
+The design keeps deep burgundy dominant, uses champagne gold selectively for emphasis and important controls, and reserves warm ivory for clear, comfortable reading.
 ---
 
 ## 🎯 Project Objectives
@@ -244,6 +243,6 @@ Multan, Pakistan
 
 <p align="center">
   <strong>ROYAL QUANTUM</strong><br>
-  <em>Midnight Navy • Champagne Gold</em><br>
+  <em>Burgundy Royale • Champagne Gold</em><br>
   Learn • Visualize • Experiment • Innovate
 </p>
