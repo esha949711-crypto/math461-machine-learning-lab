@@ -1667,7 +1667,7 @@
         const mctx = miniCanvas.getContext('2d');
         const W = miniCanvas.width, H = miniCanvas.height;
         mctx.clearRect(0, 0, W, H);
-        mctx.fillStyle = '#030A0E';
+        mctx.fillStyle = '#10070D';
         mctx.fillRect(0, 0, W, H);
 
         // Axes
@@ -1701,7 +1701,7 @@
       function renderTheater() {
         const W = canvas.width, H = canvas.height;
         ctx.clearRect(0, 0, W, H);
-        ctx.fillStyle = '#030A0E';
+        ctx.fillStyle = '#10070D';
         ctx.fillRect(0, 0, W, H);
 
         const cx = W * 0.5, cy = H * 0.46;
@@ -1775,7 +1775,7 @@
           const cInit = [{ x: 0.2, y: 0.7 }, { x: 0.8, y: 0.7 }, { x: 0.5, y: 0.2 }];
           const cEnd = [{ x: 0.25, y: 0.34 }, { x: 0.75, y: 0.36 }, { x: 0.50, y: 0.74 }];
           const curC = cInit.map((c, i) => ({ x: c.x + (cEnd[i].x - c.x) * blend, y: c.y + (cEnd[i].y - c.y) * blend }));
-          const cols = ['#D8B68A', '#D8B68A', '#A7F3D0'];
+          const cols = ['#D8B68A', '#8D405C', '#F0D7B5'];
           kmPoints.forEach(p => {
             let best = 0, bd = Infinity;
             curC.forEach((c, ci) => { const d = Math.hypot(p.x - c.x, p.y - c.y); if (d < bd) { bd = d; best = ci; } });
@@ -2441,7 +2441,7 @@
           traces = [
             { x: c1.map(p => p[0]), y: c1.map(p => p[1]), mode: 'markers', name: 'Cluster 1', marker: { color: '#D8B68A', size: 8 } },
             { x: c2.map(p => p[0]), y: c2.map(p => p[1]), mode: 'markers', name: 'Cluster 2', marker: { color: '#D8B68A', size: 8 } },
-            { x: c3.map(p => p[0]), y: c3.map(p => p[1]), mode: 'markers', name: 'Cluster 3', marker: { color: '#A7F3D0', size: 8 } },
+            { x: c3.map(p => p[0]), y: c3.map(p => p[1]), mode: 'markers', name: 'Cluster 3', marker: { color: '#F0D7B5', size: 8 } },
             { x: [1.8, 5.2, 3.5], y: [2.0, 2.4, 5.4], mode: 'markers', name: 'Centroids μⱼ', marker: { color: '#FBBF24', size: 14, symbol: 'diamond' } }
           ];
           desc = 'Alternates nearest-centroid assignment and mean recalculation until Within-Cluster Sum of Squares (Inertia) reaches a stationary minimum.';
